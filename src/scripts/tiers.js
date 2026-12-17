@@ -18,7 +18,7 @@ import trashBinOpenIcon from "@images/trash_bin_open.png";
 import trashBin from "@images/trash_bin.png";
 
 const MAX_NAME_LEN = 200;
-const DEFAULT_TIERS = ["S", "A", "B", "C", "D", "E", "F"];
+const DEFAULT_TIERS = ["S", "A", "B", "C", "D", "F"];
 const TIER_COLORS = [
   // from S to F
   "#ff6666",
